@@ -7,8 +7,30 @@
   <meta name="description" content="Satya Builders and Colonisers - Your 'One Stop' partner for real estate and home consulting in Jammu since 1999. Led by Th. Pushpinder Singh Charak, Sector-2, Channi Himmat." />
   <meta name="keywords" content="Satya Builders and Colonisers, Real Estate Jammu, Channi Himmat property, Trikuta Nagar plots, luxury villas Jammu, Pushpinder Singh Charak, construction contractor Jammu, Peehar Villas" />
   
-  <!-- Favicon / Logo -->
-  <link rel="icon" type="image/png" href="./assets/logo-fitted.png" />
+  <link rel="canonical" href="https://satyabuilderscolonisers.com/" />
+  
+  <!-- Standard Favicons & Google Search Icon Requirements -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph / Social Media Preview Cards -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://satyabuilderscolonisers.com/" />
+  <meta property="og:title" content="Satya Builders and Colonisers | Luxury Real Estate &amp; Construction | Jammu" />
+  <meta property="og:description" content="Satya Builders and Colonisers - Your 'One Stop' partner for real estate and home consulting in Jammu since 1999. Led by Th. Pushpinder Singh Charak, Sector-2, Channi Himmat." />
+  <meta property="og:image" content="https://satyabuilderscolonisers.com/assets/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Satya Builders and Colonisers | Luxury Real Estate" />
+  <meta name="twitter:description" content="Premier real estate advisory, turnkey architectural design, and construction in Jammu since 1999." />
+  <meta name="twitter:image" content="https://satyabuilderscolonisers.com/assets/og-image.png" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -117,12 +139,14 @@
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "name": "Satya Builders and Colonisers",
-    "image": "./assets/logo-fitted.png",
+    "url": "https://satyabuilderscolonisers.com/",
+    "logo": "https://satyabuilderscolonisers.com/assets/favicon-512x512.png",
+    "image": "https://satyabuilderscolonisers.com/assets/og-image.png",
     "founder": {
       "@type": "Person",
       "name": "Th. Pushpinder Singh Charak",
       "jobTitle": "Founder",
-      "image": "./assets/founder.jpeg"
+      "image": "https://satyabuilderscolonisers.com/assets/founder.jpeg"
     },
     "foundingDate": "1999",
     "description": "Premier luxury real estate advisory, turnkey architectural design, and construction firm operating in Channi Himmat, Jammu.",
@@ -632,7 +656,7 @@
         <!-- Project 2: Peehar Villas, Trikuta Nagar South Extension (Upcoming) -->
         <div class="glass-card rounded-2xl overflow-hidden border border-[#eadfd0] flex flex-col group">
           <div class="relative h-80 sm:h-96 overflow-hidden bg-stone-950 cursor-pointer" onclick="openImageModal(document.getElementById('peeharMain').src, document.getElementById('peeharMain').alt)">
-            <img id="peeharMain" src="./assets/peehar-entrance.jpeg" alt="Peehar Villas - Gated entrance, Trikuta Nagar South Extension" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <img id="peeharMain" src="./assets/peehar-facade.jpeg?v=2" alt="Peehar Villas - Twin duplex row villa front elevation, Trikuta Nagar South Extension" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
             <div class="absolute top-4 left-4">
               <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-gold text-white shadow-md">
                 Upcoming Project
@@ -645,24 +669,24 @@
             </div>
             <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <span class="px-4 py-2 rounded-lg bg-black/75 border border-brand-gold/60 text-white text-xs font-bold flex items-center gap-2 backdrop-blur-sm">
-                <i data-lucide="maximize-2" class="w-4 h-4 text-brand-gold"></i> Click to Enlarge Render
+                <i data-lucide="maximize-2" class="w-4 h-4 text-brand-gold"></i> Click to Enlarge Photo
               </span>
             </div>
           </div>
 
           <!-- Peehar Villas Thumbnail Gallery -->
           <div class="grid grid-cols-4 gap-2 px-4 pt-4">
-            <button type="button" onclick="setPeehar(this, './assets/peehar-entrance.jpeg', 'Peehar Villas - Gated entrance, Trikuta Nagar South Extension')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-brand-gold shadow-sm">
-              <img src="./assets/peehar-entrance.jpeg" alt="Entrance" class="w-full h-full object-cover" />
+            <button type="button" onclick="setPeehar(this, './assets/peehar-facade.jpeg?v=2', 'Peehar Villas - Twin duplex row villa front elevation, Trikuta Nagar South Extension')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-brand-gold shadow-sm">
+              <img src="./assets/peehar-facade.jpeg?v=2" alt="Front elevation" class="w-full h-full object-cover" />
             </button>
-            <button type="button" onclick="setPeehar(this, './assets/peehar-facade.jpeg', 'Peehar Villas - Row villa facade')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
-              <img src="./assets/peehar-facade.jpeg" alt="Facade" class="w-full h-full object-cover" />
+            <button type="button" onclick="setPeehar(this, './assets/peehar-entrance.jpeg?v=2', 'Peehar Villas - Row villa facade and car porch entrance')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/peehar-entrance.jpeg?v=2" alt="Villa porch facade" class="w-full h-full object-cover" />
             </button>
-            <button type="button" onclick="setPeehar(this, './assets/peehar-street.jpeg', 'Peehar Villas - Internal avenue')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
-              <img src="./assets/peehar-street.jpeg" alt="Internal road" class="w-full h-full object-cover" />
+            <button type="button" onclick="setPeehar(this, './assets/peehar-street.jpeg?v=2', 'Peehar Villas - Internal avenue construction view')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/peehar-street.jpeg?v=2" alt="Internal avenue" class="w-full h-full object-cover" />
             </button>
-            <button type="button" onclick="setPeehar(this, './assets/peehar-aerial.jpeg', 'Peehar Villas - Elevated view of the community')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
-              <img src="./assets/peehar-aerial.jpeg" alt="Elevated view" class="w-full h-full object-cover" />
+            <button type="button" onclick="setPeehar(this, './assets/peehar-aerial.jpeg?v=2', 'Peehar Villas - Elevated terrace view of the community')" class="peehar-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/peehar-aerial.jpeg?v=2" alt="Elevated view" class="w-full h-full object-cover" />
             </button>
           </div>
 
@@ -730,12 +754,6 @@
               <!-- Image Container -->
               <div class="relative w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden border-2 border-brand-gold/60 shadow-2xl bg-stone-950">
                 <img src="./assets/founder.jpeg?v=2" alt="Th. Pushpinder Singh Charak - Founder of Satya Builders & Colonisers" class="w-full h-auto object-cover transform group-hover:scale-102 transition-transform duration-500" />
-                <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
-                <div class="absolute bottom-4 left-4 right-4 text-center">
-                  <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-white text-[#181614] shadow-md border border-[#eadfd0]">
-                    Founder
-                  </span>
-                </div>
               </div>
             </div>
           </div>

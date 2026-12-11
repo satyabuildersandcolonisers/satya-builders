@@ -1,0 +1,19 @@
+{
+  "name": "Satya Builders and Colonisers",
+  "short_name": "Satya Builders",
+  "icons": [
+    {
+      "src": "/assets/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#14120e",
+  "background_color": "#faf7f2",
+  "display": "standalone"
+}

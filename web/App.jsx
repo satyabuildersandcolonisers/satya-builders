@@ -50,12 +50,12 @@ const ASSETS = {
   infrastructure: './assets/infrastructure.jpg',
 };
 
-// Peehar Villas (Trikuta Nagar South Extension) — render gallery.
+// Peehar Villas (Trikuta Nagar South Extension) — site progress gallery.
 const PEEHAR_GALLERY = [
-  { src: './assets/peehar-entrance.jpeg', title: 'Peehar Villas — Gated entrance, Trikuta Nagar South Extension' },
-  { src: './assets/peehar-facade.jpeg', title: 'Peehar Villas — Row villa facade' },
-  { src: './assets/peehar-street.jpeg', title: 'Peehar Villas — Internal avenue' },
-  { src: './assets/peehar-aerial.jpeg', title: 'Peehar Villas — Elevated view of the community' },
+  { src: './assets/peehar-facade.jpeg?v=2', title: 'Peehar Villas — Twin duplex row villa front elevation, Trikuta Nagar South Extension' },
+  { src: './assets/peehar-entrance.jpeg?v=2', title: 'Peehar Villas — Row villa facade and car porch entrance' },
+  { src: './assets/peehar-street.jpeg?v=2', title: 'Peehar Villas — Internal avenue construction view' },
+  { src: './assets/peehar-aerial.jpeg?v=2', title: 'Peehar Villas — Elevated terrace view of the community' },
 ];
 
 // Animation Variants for Framer Motion
@@ -770,7 +770,7 @@ export default function App() {
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <span className="px-4 py-2 rounded-lg bg-black/75 border border-[#b48a58]/60 text-white text-xs font-bold flex items-center gap-2 backdrop-blur-sm">
-                    <Maximize2 className="w-4 h-4 text-[#b48a58]" /> Click to Enlarge Render
+                    <Maximize2 className="w-4 h-4 text-[#b48a58]" /> Click to Enlarge Photo
                   </span>
                 </div>
               </div>
@@ -872,12 +872,6 @@ export default function App() {
                       alt="Th. Pushpinder Singh Charak - Founder" 
                       className="w-full h-auto object-cover transform group-hover:scale-102 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent" />
-                    <div className="absolute bottom-4 left-4 right-4 text-center">
-                      <span className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-white text-[#181614] shadow-md border border-[#eadfd0]">
-                        Founder
-                      </span>
-                    </div>
                   </div>
                 </div>
               </div>
