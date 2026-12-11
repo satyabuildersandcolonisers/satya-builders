@@ -50,12 +50,16 @@ const ASSETS = {
   infrastructure: './assets/infrastructure.jpg',
 };
 
-// Peehar Villas (Trikuta Nagar South Extension) — site progress gallery.
+// Peehar Villas (Trikuta Nagar South Extension) — renders & site progress gallery.
 const PEEHAR_GALLERY = [
-  { src: './assets/peehar-facade.jpeg?v=2', title: 'Peehar Villas — Twin duplex row villa front elevation, Trikuta Nagar South Extension' },
-  { src: './assets/peehar-entrance.jpeg?v=2', title: 'Peehar Villas — Row villa facade and car porch entrance' },
-  { src: './assets/peehar-street.jpeg?v=2', title: 'Peehar Villas — Internal avenue construction view' },
-  { src: './assets/peehar-aerial.jpeg?v=2', title: 'Peehar Villas — Elevated terrace view of the community' },
+  { src: './assets/peehar-entrance.jpeg?v=3', title: 'Peehar Villas — Gated entrance, Trikuta Nagar South Extension' },
+  { src: './assets/peehar-facade.jpeg?v=3', title: 'Peehar Villas — Row villa facade render' },
+  { src: './assets/peehar-street.jpeg?v=3', title: 'Peehar Villas — Internal avenue render' },
+  { src: './assets/peehar-aerial.jpeg?v=3', title: 'Peehar Villas — Elevated view of the community' },
+  { src: './assets/peehar-site-front.jpeg', title: 'Peehar Villas — Twin duplex row villa construction progress' },
+  { src: './assets/peehar-site-porch.jpeg', title: 'Peehar Villas — Row villa facade and car porch construction' },
+  { src: './assets/peehar-site-avenue.jpeg', title: 'Peehar Villas — Internal avenue construction view' },
+  { src: './assets/peehar-site-elevated.jpeg', title: 'Peehar Villas — Elevated terrace construction view' },
 ];
 
 // Animation Variants for Framer Motion
