@@ -992,49 +992,51 @@
 
         <!-- Lead Capture Form -->
         <div class="lg:col-span-7">
-          <div class="glass-card rounded-3xl p-8 sm:p-10 border border-[#eadfd0] shadow-2xl shadow-brand-gold/5">
+          <div class="glass-card rounded-3xl p-5 sm:p-10 border border-[#eadfd0] shadow-2xl shadow-brand-gold/5">
             <h3 class="font-serif-luxury text-2xl font-bold text-[#181614] mb-2">Send an Inquiry</h3>
-            <p class="text-[#665d50] text-xs mb-8">
-              Fill out your details below. You will receive an immediate response from Th. Pushpinder Singh Charak.
+            <p class="text-[#665d50] text-sm sm:text-xs mb-6 sm:mb-8">
+              Leave your name and number and Th. Pushpinder Singh Charak will call you back. For anything urgent, call <a href="tel:+919419143358" class="font-semibold text-[#181614] hover:text-brand-gold whitespace-nowrap">+91 94191 43358</a>.
             </p>
 
-            <form id="leadForm" class="space-y-6" onsubmit="handleFormSubmit(event)">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <form id="leadForm" class="space-y-5 sm:space-y-6" onsubmit="handleFormSubmit(event)">
+              <!-- Spam trap: real visitors never see or fill this -->
+              <input type="text" id="formHoney" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
                 <!-- Name -->
                 <div>
                   <label for="fullName" class="block text-xs uppercase tracking-wider text-[#38332c] font-bold mb-2">
                     Full Name *
                   </label>
-                  <input type="text" id="fullName" required placeholder="e.g. Vikramaditya Sharma" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
+                  <input type="text" id="fullName" required autocomplete="name" placeholder="e.g. Vikramaditya Sharma" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
                 </div>
                 <!-- Phone -->
                 <div>
                   <label for="phone" class="block text-xs uppercase tracking-wider text-[#38332c] font-bold mb-2">
                     Phone / Mobile Number *
                   </label>
-                  <input type="tel" id="phone" required placeholder="+91 98765 43210" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
+                  <input type="tel" id="phone" required autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
                 </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
                 <!-- Email -->
                 <div>
                   <label for="email" class="block text-xs uppercase tracking-wider text-[#38332c] font-bold mb-2">
                     Email Address
                   </label>
-                  <input type="email" id="email" placeholder="name@domain.com" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
+                  <input type="email" id="email" autocomplete="email" placeholder="name@domain.com" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
                 </div>
                 <!-- Service Required -->
                 <div>
                   <label for="serviceInterest" class="block text-xs uppercase tracking-wider text-[#38332c] font-bold mb-2">
                     Service / Project of Interest *
                   </label>
-                  <select id="serviceInterest" required class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-sm focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all">
-                    <option value="Peehar Villas - Trikuta Nagar South Extension">Peehar Villas (Trikuta Nagar South Ext.)</option>
-                    <option value="Buy/Sell Plots">Buy / Sell Plots (Channi Himmat / Trikuta)</option>
-                    <option value="Home Consultancy">Home &amp; Valuation Consultancy</option>
-                    <option value="Construction Services">Turnkey Construction Services</option>
-                    <option value="Architecture & Design">Architectural &amp; 3D Elevation Design</option>
+                  <select id="serviceInterest" required class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all">
+                    <option value="Peehar Villas - Trikuta Nagar South Extension">Peehar Villas</option>
+                    <option value="Buy/Sell Plots">Buy / Sell Plots</option>
+                    <option value="Home Consultancy">Home &amp; Valuation Advice</option>
+                    <option value="Construction Services">Turnkey Construction</option>
+                    <option value="Architecture & Design">Architecture &amp; 3D Design</option>
                     <option value="Offices & Commercial Spaces">Offices &amp; Commercial Spaces</option>
                     <option value="Other">Other</option>
                   </select>
@@ -1044,25 +1046,38 @@
               <!-- Message -->
               <div>
                 <label for="message" class="block text-xs uppercase tracking-wider text-[#38332c] font-bold mb-2">
-                  Message / Property Specifications *
+                  Message <span class="normal-case tracking-normal font-normal text-[#9c9183]">(optional)</span>
                 </label>
-                <textarea id="message" rows="4" required placeholder="Describe your requirement (location, plot size, budget, or architectural goals)..." class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all resize-none"></textarea>
+                <textarea id="message" rows="3" placeholder="Plot size, budget, preferred area or anything else we should know" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all resize-none"></textarea>
               </div>
 
               <!-- Submit Button (Email) -->
               <button type="submit" id="submitBtn" class="w-full py-4 rounded-xl text-sm font-semibold tracking-wider uppercase bg-gradient-to-r from-brand-gold-dark via-brand-gold to-brand-gold-light text-white shadow-xl shadow-brand-gold/30 hover:shadow-brand-gold/50 hover:-translate-y-0.5 active:translate-y-0 disabled:opacity-75 disabled:cursor-not-allowed transition-all flex items-center justify-center gap-2">
-                <span id="submitBtnText">Send Inquiry via Email</span>
+                <span id="submitBtnText">Send Inquiry</span>
                 <i data-lucide="send" id="submitBtnIcon" class="w-4 h-4"></i>
               </button>
 
               <!-- Success Message Box -->
-              <div id="formSuccess" class="hidden p-5 rounded-2xl bg-[#f0fdf4] border border-emerald-300 text-emerald-900 text-xs shadow-md">
+              <div id="formSuccess" role="status" class="hidden p-5 rounded-2xl bg-[#f0fdf4] border border-emerald-300 text-emerald-900 text-sm sm:text-xs shadow-md">
                 <div class="flex items-center gap-2 font-bold text-sm text-emerald-800">
-                  <i data-lucide="check-circle" class="w-5 h-5 text-emerald-600"></i> Inquiry Sent Successfully!
+                  <i data-lucide="check-circle" class="w-5 h-5 text-emerald-600"></i> Thank you, your inquiry has been sent
                 </div>
-                <div class="mt-2 space-y-1 text-emerald-700">
-                  <p>✓ Your message has been delivered to <strong>satyabuildersandcolonisers@gmail.com</strong>.</p>
-                  <p>Th. Pushpinder Singh Charak will review your requirements and reach out to you shortly.</p>
+                <p class="mt-2 text-emerald-700">Th. Pushpinder Singh Charak will call you back on the number you gave. For anything urgent, call <a href="tel:+919419143358" class="font-semibold underline whitespace-nowrap">+91 94191 43358</a>.</p>
+              </div>
+
+              <!-- Error Message Box (shown only if the inquiry could not be sent) -->
+              <div id="formError" role="alert" class="hidden p-5 rounded-2xl bg-[#fff7ed] border border-amber-300 text-amber-900 text-sm sm:text-xs shadow-md">
+                <div class="flex items-center gap-2 font-bold text-sm text-amber-900">
+                  <i data-lucide="alert-triangle" class="w-5 h-5 text-amber-600"></i> Sorry, your inquiry could not be sent
+                </div>
+                <p class="mt-2 text-amber-800">Please try again, or reach us directly. Your details are still filled in above.</p>
+                <div class="mt-4 flex flex-col sm:flex-row gap-3">
+                  <a href="tel:+919419143358" class="flex-1 px-4 py-3 rounded-xl bg-white border border-[#d8cbba] text-[#181614] font-semibold text-xs tracking-wider uppercase inline-flex items-center justify-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i> Call +91 94191 43358
+                  </a>
+                  <a id="formErrorWhatsApp" href="https://wa.me/919419143358" target="_blank" rel="noopener" class="flex-1 px-4 py-3 rounded-xl bg-[#1f7a4d] text-white font-semibold text-xs tracking-wider uppercase inline-flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> Send on WhatsApp
+                  </a>
                 </div>
               </div>
             </form>
@@ -1223,47 +1238,65 @@
       const phone = document.getElementById('phone').value.trim();
       const email = document.getElementById('email').value.trim() || 'Not provided';
       const service = document.getElementById('serviceInterest').value;
-      const message = document.getElementById('message').value.trim();
+      const message = document.getElementById('message').value.trim() || 'No message';
+      const honey = document.getElementById('formHoney').value;
 
       const submitBtn = document.getElementById('submitBtn');
       const submitBtnText = document.getElementById('submitBtnText');
       const successBox = document.getElementById('formSuccess');
+      const errorBox = document.getElementById('formError');
 
-      // Update button loading state
+      if (successBox) successBox.classList.add('hidden');
+      if (errorBox) errorBox.classList.add('hidden');
       if (submitBtn) submitBtn.disabled = true;
-      if (submitBtnText) submitBtnText.textContent = 'Sending Inquiry...';
+      if (submitBtnText) submitBtnText.textContent = 'Sending...';
 
-      // 1. Dispatch lead to satyabuildersandcolonisers@gmail.com via FormSubmit AJAX
+      // Send the lead to the business Gmail via FormSubmit, and only report success if it really went through
+      let sent = false;
       try {
-        await fetch('https://formsubmit.co/ajax/satyabuildersandcolonisers@gmail.com', {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 20000);
+        const res = await fetch('https://formsubmit.co/ajax/satyabuildersandcolonisers@gmail.com', {
           method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          signal: controller.signal,
           body: JSON.stringify({
             'Client Name': name,
             'Phone / Mobile': phone,
             'Email Address': email,
             'Service Interested In': service,
-            'Message / Property Specifications': message,
-            '_subject': `New Consultation Lead: ${name} (${service})`,
+            'Message': message,
+            '_subject': `New Website Inquiry: ${name} (${service})`,
             '_template': 'table',
-            '_captcha': 'false'
+            '_captcha': 'false',
+            '_honey': honey
           })
         });
+        clearTimeout(timer);
+        const data = await res.json().catch(() => ({}));
+        sent = res.ok && String(data.success) === 'true';
+        if (!sent) console.warn('Inquiry not accepted:', res.status, data);
       } catch (err) {
-        console.warn('Email dispatch notice:', err);
+        console.warn('Inquiry could not be sent:', err);
       }
 
-      // 2. Display success notification
-      if (successBox) successBox.classList.remove('hidden');
+      if (sent) {
+        document.getElementById('leadForm').reset();
+        if (successBox) successBox.classList.remove('hidden');
+        if (successBox) successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else {
+        // Pre-fill a WhatsApp message so the visitor can send the same details in one tap
+        const wa = document.getElementById('formErrorWhatsApp');
+        if (wa) {
+          const text = `Hello, I'm ${name} (${phone}). I'm interested in: ${service}.` + (message !== 'No message' ? ` ${message}` : '');
+          wa.href = 'https://wa.me/919419143358?text=' + encodeURIComponent(text);
+        }
+        if (errorBox) errorBox.classList.remove('hidden');
+        if (errorBox) errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
       if (typeof lucide !== 'undefined') lucide.createIcons();
-
-      // 3. Reset form and restore button
-      document.getElementById('leadForm').reset();
       if (submitBtn) submitBtn.disabled = false;
-      if (submitBtnText) submitBtnText.textContent = 'Send Inquiry via Email';
+      if (submitBtnText) submitBtnText.textContent = 'Send Inquiry';
     }
   </script>
 </body>
