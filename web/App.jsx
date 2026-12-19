@@ -34,7 +34,7 @@ import {
  * ASSET INJECTION GUIDE:
  * - Logo: Place your fitted logo at `./assets/logo-fitted.png`
  * - Founder Portrait: Place Pushpinder Ji's photo at `./assets/founder.jpeg`
- * - Project 1 (Completed): Place photo at `./assets/project-villa.png`
+ * - Project 1 (Completed): Place photo at `./assets/project-villa.jpg`
  * - Project 2 (Upcoming, Peehar Villas): `./assets/peehar-*.jpeg`
  * - Hero Background: Place background skyline at `./assets/hero-bg.jpg`
  * ==============================================================================
@@ -45,7 +45,7 @@ const ASSETS = {
   logo: './assets/logo-fitted.png',
   founder: './assets/founder.jpeg?v=2',
   heroBg: './assets/hero-bg.jpg',
-  project1: './assets/project-villa.png',
+  project1: './assets/project-villa.jpg',
   commercial: './assets/commercial.jpg',
   infrastructure: './assets/infrastructure.jpg',
 };
