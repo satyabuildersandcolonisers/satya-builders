@@ -998,7 +998,7 @@
               Leave your name and number and Th. Pushpinder Singh Charak will call you back. For anything urgent, call <a href="tel:+919419143358" class="font-semibold text-[#181614] hover:text-brand-gold whitespace-nowrap">+91 94191 43358</a>.
             </p>
 
-            <form id="leadForm" class="space-y-5 sm:space-y-6" onsubmit="handleFormSubmit(event)">
+            <form id="leadForm" novalidate class="space-y-5 sm:space-y-6" onsubmit="handleFormSubmit(event)">
               <!-- Spam trap: real visitors never see or fill this -->
               <input type="text" id="formHoney" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
@@ -1008,13 +1008,15 @@
                     Full Name *
                   </label>
                   <input type="text" id="fullName" required autocomplete="name" placeholder="e.g. Vikramaditya Sharma" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
+                  <p id="fullNameError" class="hidden mt-1.5 text-xs font-medium text-red-700"></p>
                 </div>
                 <!-- Phone -->
                 <div>
                   <label for="phone" class="block text-xs uppercase tracking-wider text-[#38332c] font-bold mb-2">
                     Phone / Mobile Number *
                   </label>
-                  <input type="tel" id="phone" required autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
+                  <input type="tel" id="phone" required autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
+                  <p id="phoneError" class="hidden mt-1.5 text-xs font-medium text-red-700"></p>
                 </div>
               </div>
 
@@ -1025,6 +1027,7 @@
                     Email Address
                   </label>
                   <input type="email" id="email" autocomplete="email" placeholder="name@domain.com" class="w-full px-4 py-3.5 rounded-xl bg-[#faf7f2] border border-[#d8cbba] text-[#181614] text-base sm:text-sm placeholder-[#9c9183] focus:outline-none focus:bg-white focus:border-brand-gold focus:ring-2 focus:ring-brand-gold/20 transition-all" />
+                  <p id="emailError" class="hidden mt-1.5 text-xs font-medium text-red-700"></p>
                 </div>
                 <!-- Service Required -->
                 <div>
@@ -1232,6 +1235,62 @@
     });
 
     // Handle Form Submit: Dispatches directly to satyabuildersandcolonisers@gmail.com
+    // Check name, phone and email before sending, so fake or mistyped details are caught on the spot
+    function checkPhone(raw) {
+      const hasPlus = raw.trim().startsWith('+');
+      if (/[^0-9+\s\-().]/.test(raw)) return 'Please use digits only.';
+      let d = raw.replace(/\D/g, '');
+      if (!hasPlus && d.length === 11 && d.startsWith('0')) d = d.slice(1);
+      if (d.length === 12 && d.startsWith('91')) d = d.slice(2);
+      else if (hasPlus) {
+        // Overseas numbers (e.g. NRI clients)
+        return (d.length >= 8 && d.length <= 15 && !/^(\d)\1+$/.test(d)) ? '' : 'Please enter a valid phone number with country code.';
+      }
+      if (d.length !== 10) return 'Please enter a 10-digit mobile number.';
+      if (!/^[6-9]/.test(d)) return 'Indian mobile numbers start with 6, 7, 8 or 9.';
+      if (/^(\d)\1{9}$/.test(d) || ['9876543210','1234567890','9123456789','9999999999'].includes(d)) return 'Please enter your real mobile number.';
+      return '';
+    }
+    function checkEmail(v) {
+      if (!v) return '';
+      if (!/^[a-z0-9._%+\-]+@[a-z0-9\-]+(\.[a-z0-9\-]+)*\.[a-z]{2,}$/i.test(v)) return 'Please enter a valid email address, or leave it empty.';
+      const domain = v.split('@')[1].toLowerCase();
+      if (['domain.com','example.com','test.com','email.com','abc.com','xyz.com'].includes(domain)) return 'Please enter your real email address, or leave it empty.';
+      return '';
+    }
+    function checkName(v) {
+      const letters = (v.match(/\p{L}/gu) || []).length;
+      if (letters < 2) return 'Please enter your name.';
+      if (/\d/.test(v)) return 'Names should not contain numbers.';
+      return '';
+    }
+    function validateLeadForm() {
+      const checks = [
+        ['fullName', checkName(document.getElementById('fullName').value.trim())],
+        ['phone', checkPhone(document.getElementById('phone').value)],
+        ['email', checkEmail(document.getElementById('email').value.trim())]
+      ];
+      let first = null;
+      checks.forEach(([id, msg]) => {
+        const input = document.getElementById(id);
+        const box = document.getElementById(id + 'Error');
+        box.textContent = msg;
+        box.classList.toggle('hidden', !msg);
+        input.classList.toggle('border-red-400', !!msg);
+        input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+        if (msg && !first) first = input;
+      });
+      if (first) { first.focus(); first.scrollIntoView({ behavior: 'smooth', block: 'center' }); return false; }
+      return true;
+    }
+    ['fullName', 'phone', 'email'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener('input', () => {
+        const box = document.getElementById(id + 'Error');
+        if (box && !box.classList.contains('hidden')) { box.classList.add('hidden'); el.classList.remove('border-red-400'); }
+      });
+    });
+
     async function handleFormSubmit(e) {
       e.preventDefault();
       const name = document.getElementById('fullName').value.trim();
@@ -1248,6 +1307,7 @@
 
       if (successBox) successBox.classList.add('hidden');
       if (errorBox) errorBox.classList.add('hidden');
+      if (!validateLeadForm()) return;
       if (submitBtn) submitBtn.disabled = true;
       if (submitBtnText) submitBtnText.textContent = 'Sending...';
 
