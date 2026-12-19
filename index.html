@@ -743,6 +743,106 @@
               </a>
             </div>
           </div>
+        </div>
+
+        <!-- Project 3: Ongoing construction (site photos) -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-[#eadfd0] flex flex-col lg:flex-row group lg:col-span-2">
+          <div class="lg:w-3/5 flex flex-col">
+            <div class="relative h-80 sm:h-[28rem] overflow-hidden bg-stone-950 cursor-pointer" onclick="openImageModal(document.getElementById('ongoingMain').src, document.getElementById('ongoingMain').alt)">
+              <img id="ongoingMain" src="./assets/ongoing/site-01.jpg" alt="Ongoing Project - Front elevation with car porch and ground-floor openings" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+              <div class="absolute top-4 left-4">
+                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-sky-700 text-white shadow-md">
+                  Under Construction
+                </span>
+              </div>
+              <div class="absolute top-4 right-4">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/95 text-[#181614] shadow-md border border-[#eadfd0]">
+                  Site Photos &middot; Dec 2026
+                </span>
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="px-4 py-2 rounded-lg bg-black/75 border border-brand-gold/60 text-white text-xs font-bold flex items-center gap-2 backdrop-blur-sm">
+                  <i data-lucide="maximize-2" class="w-4 h-4 text-brand-gold"></i> Click to Enlarge Photo
+                </span>
+              </div>
+            </div>
+            <!-- Ongoing Project Thumbnail Gallery -->
+            <div class="grid grid-cols-4 sm:grid-cols-6 gap-2 p-4">
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-01.jpg', 'Ongoing Project - Front elevation with car porch and ground-floor openings')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-brand-gold shadow-sm">
+              <img src="./assets/ongoing/thumb-01.jpg" alt="Front elevation with car porch and ground-floor openings" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-02.jpg', 'Ongoing Project - Side elevation and rear works')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-02.jpg" alt="Side elevation and rear works" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-03.jpg', 'Ongoing Project - Brick masonry and slab work rising floor by floor')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-03.jpg" alt="Brick masonry and slab work rising floor by floor" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-04.jpg', 'Ongoing Project - Front yard and boundary preparation')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-04.jpg" alt="Front yard and boundary preparation" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-05.jpg', 'Ongoing Project - Rooftop terrace and stair cabin')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-05.jpg" alt="Rooftop terrace and stair cabin" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-06.jpg', 'Ongoing Project - Double-height living space with gallery')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-06.jpg" alt="Double-height living space with gallery" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-07.jpg', 'Ongoing Project - Upper floor hall with open stair well')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-07.jpg" alt="Upper floor hall with open stair well" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-08.jpg', 'Ongoing Project - Ground floor room with window openings')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-08.jpg" alt="Ground floor room with window openings" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-09.jpg', 'Ongoing Project - Double-height hall from below')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-09.jpg" alt="Double-height hall from below" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-10.jpg', 'Ongoing Project - Upward view of the structure')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-10.jpg" alt="Upward view of the structure" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            <button type="button" onclick="setOngoing(this, './assets/ongoing/site-11.jpg', 'Ongoing Project - Front elevation, wider view')" class="ongoing-thumb h-16 rounded-lg overflow-hidden border-2 border-transparent opacity-75 hover:opacity-100 shadow-sm">
+              <img src="./assets/ongoing/thumb-11.jpg" alt="Front elevation, wider view" loading="lazy" class="w-full h-full object-cover" />
+            </button>
+            </div>
+          </div>
+          <div class="p-8 lg:w-2/5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <h3 class="font-serif-luxury text-2xl font-bold text-[#181614] group-hover:text-brand-gold transition-colors">
+                  Ongoing Residence
+                </h3>
+                <span class="text-sm font-bold text-[#7a5530]">Work in Progress</span>
+              </div>
+              <p class="text-[#5c5449] text-sm leading-relaxed mb-4">
+                A contemporary independent residence currently under construction by our team. The RCC frame, slabs and brick masonry are complete, with a double-height living area, cantilevered sunshades and a rooftop terrace now taking shape. These are real photos from the site showing progress on the ground.
+              </p>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#6e6456] font-medium mb-6">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i>RCC framed structure</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i>Double-height living space</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i>Cantilevered sunshades &amp; porch</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i>Rooftop terrace</li>
+              </ul>
+              <div class="grid grid-cols-3 gap-3 py-3 border-y border-[#eadfd0] text-xs">
+                <div>
+                  <span class="text-[#786e60] block font-medium">Typology</span>
+                  <strong class="text-[#181614]">Independent House</strong>
+                </div>
+                <div>
+                  <span class="text-[#786e60] block font-medium">Stage</span>
+                  <strong class="text-[#181614]">Structure Complete</strong>
+                </div>
+                <div>
+                  <span class="text-[#786e60] block font-medium">Status</span>
+                  <strong class="text-sky-700 font-bold">Ongoing</strong>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 flex items-center justify-between">
+              <a href="#contact" class="text-xs font-bold uppercase tracking-wider text-[#7a5530] flex items-center gap-1.5 hover:gap-2.5 transition-all">
+                <span>Enquire About Building With Us</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -1087,6 +1187,19 @@
       main.src = src;
       main.alt = caption;
       document.querySelectorAll('.peehar-thumb').forEach(t => {
+        t.classList.remove('border-brand-gold');
+        t.classList.add('border-transparent', 'opacity-75');
+      });
+      btn.classList.add('border-brand-gold');
+      btn.classList.remove('border-transparent', 'opacity-75');
+    }
+
+    // Ongoing project gallery: swap main image and highlight active thumbnail
+    function setOngoing(btn, src, caption) {
+      const main = document.getElementById('ongoingMain');
+      main.src = src;
+      main.alt = caption;
+      document.querySelectorAll('.ongoing-thumb').forEach(t => {
         t.classList.remove('border-brand-gold');
         t.classList.add('border-transparent', 'opacity-75');
       });
