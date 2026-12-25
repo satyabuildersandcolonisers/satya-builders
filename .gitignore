@@ -14,3 +14,9 @@ ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 .DS_Store
+
+# Raw photos and videos live in "Satya Builders Media", not in the website
+/pictures/
+*.mp4
+*.mov
+*.MOV
